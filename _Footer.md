@@ -1,0 +1,1 @@
+A pair of feet, apparently still attached to their owner. They're covered in a smelly white fluid. Ick.
